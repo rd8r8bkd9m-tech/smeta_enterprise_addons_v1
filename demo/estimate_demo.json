@@ -1,0 +1,37 @@
+{
+  "id": "DEMO-EST-001",
+  "region": "RU-16",
+  "currency": "RUB",
+  "overheadPct": 16,
+  "profitPct": 12,
+  "vatPct": 20,
+  "positions": [
+    {
+      "id": "P1",
+      "code": "ГЭСН 15-02-026-01",
+      "name": "Штукатурка стен механизированная, 15 мм",
+      "unit": "m2",
+      "qty": 24.0,
+      "price": 780.0,
+      "subtotal": 18720.0,
+      "rationale": "толщина 18 мм → K_thickness=1.15; высота 3.1 м → K_height=1.00; индексы региона RU-16"
+    },
+    {
+      "id": "P2",
+      "code": "ГЭСН 15-02-031-01",
+      "name": "Штукатурка откосов плоских",
+      "unit": "m",
+      "qty": 18.0,
+      "price": 260.0,
+      "subtotal": 4680.0,
+      "rationale": "ширина 0.25 м; двойной слой → K_double=1.20"
+    }
+  ],
+  "totals": {
+    "direct": 23400.0,
+    "overhead": 3744.0,
+    "profit": 2917.0,
+    "vat": 6032.2,
+    "grand": 36093.2
+  }
+}
